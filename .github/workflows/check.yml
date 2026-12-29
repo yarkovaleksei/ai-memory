@@ -1,7 +1,7 @@
 # Проверки на трёх системах (ADR-009): тесты, линтеры, типы.
 name: check
 
-# Сайт (www/ и его публикация, ADR-032) и шаблоны issues и PR проверять
+# Шаблоны issues и PR проверять
 # нечем: изменения только в них проверки не запускают. Любой другой файл в
 # том же push — запускает.
 on:
@@ -9,8 +9,6 @@ on:
     branches: [main]
     paths: &checked-paths
       - "**"
-      - "!www/**"
-      - "!.github/workflows/pages.yml"
       - "!.github/ISSUE_TEMPLATE/**"
       - "!.github/pull_request_template.md"
   pull_request:
