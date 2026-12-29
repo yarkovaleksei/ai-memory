@@ -12,7 +12,7 @@ priority: "extra"
 maintainer: "yarkovaleksei <yarkovaleksei@users.noreply.github.com>"
 description: "Просмотр и правка памяти Claude Code и Codex"
 vendor: "yarkovaleksei"
-homepage: "https://github.com/yarkovaleksei/ai-memory"
+homepage: "https://alekseyyarkov.ru/posts/ai-memory/"
 license: "MIT"
 release: "1"
 
